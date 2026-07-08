@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://patiodelacanada.com.ar/sitemap.xml
